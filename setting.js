@@ -26,6 +26,6 @@
 const config = require('./lib/config');
 
 module.exports = config.buildProxy({
-  SESSION_ID: process.env.SESSION_ID || 'SAHANSID1:vcd2JRBIO/+P8YECWkuzG+4naeaxgdEYAwg/abtsed/b8YDTXNdtfgUbwAPk1fZk+4y1BHj7tn7przEczlE82U54taTjjbJuO6djS0pDZ+BBtVRQCGrIPpxT+YFRUf2FZOaX4wiasvwhEiz6rezT4Q==', // මේ පොඩි ඉරි කෑලි දෙක ඇතුලේ Value දාන්න
-  BOT_NUMBER: '94774527220', // මේ පොඩි ඉරි කෑලි දෙක ඇතුලේ Value දාන්න
+  SESSION_ID: process.env.SESSION_ID || 'SAHANSID1:vSAHANSID1:vcd2JRBIO/+P8YECWkuzG+4naeaxgdEYAwg/abtsed/b8YDTXNdtfgUbwAPk1fZk+4y1BHj7tn7przEczlE82U54taTjjbJuO6djS0pDZ+BBtVRQCGrIPpx', // මේ පොඩි ඉරි කෑලි දෙක ඇතුලේ Value දාන්න
+  BOT_NUMBER: '94755476584', // මේ පොඩි ඉරි කෑලි දෙක ඇතුලේ Value දාන්න
 });
